@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pinky Joki – Teman Tugas Kamu</title>
+<meta name="claude:search" content="Website jasa joki tugas bernuansa pink imut dengan bunga sakura berjatuhan. Daftar 10 layanan (rangkum, ketik, makalah, laporan, PowerPoint, review jurnal, review artikel, poster, Excel, edit video), form pesan, info pembayaran, dan tombol WhatsApp. Ada mode gelap dan terang.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff5f9;--card:#fff;--ink:#4a2740;--soft:#8a5d7c;--pink:#ff6fa5;--pink2:#ffd9e8;--line:#ff9fc4;--shadow:#ffc2d9;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#24121f;--card:#341a2d;--ink:#ffe9f2;--soft:#d9a9c3;--pink:#ff8dbb;--pink2:#4a2140;--line:#ff8dbb;--shadow:#12060e;--on:#2a0f20;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#24121f;--card:#341a2d;--ink:#ffe9f2;--soft:#d9a9c3;--pink:#ff8dbb;--pink2:#4a2140;--line:#ff8dbb;--shadow:#12060e;--on:#2a0f20;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;font-weight:500;line-height:1.6;transition:background .3s,color .3s;overflow-x:hidden}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px dashed var(--pink);outline-offset:3px}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.petal{position:absolute;top:-8%;animation:fall linear infinite;opacity:.85}
+@keyframes fall{0%{transform:translate(0,-10vh) rotate(0)}50%{transform:translate(40px,55vh) rotate(180deg)}100%{transform:translate(-30px,112vh) rotate(360deg)}}
+main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:2.5px dashed var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.logo{font:800 1.4rem "Baloo 2";text-decoration:none;color:var(--pink)}
+nav{display:flex;gap:18px;font-weight:700}
+nav a{text-decoration:none}nav a:hover{color:var(--pink)}
+@media(max-width:640px){nav{display:none}}
+.tg{border:2.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font:700 .9rem Nunito;cursor:pointer;box-shadow:0 3px 0 var(--shadow)}
+.tg:active{transform:translateY(3px);box-shadow:none}
+.hero{text-align:center;padding:56px 0 36px}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);font-weight:800;max-width:14ch;margin:0 auto 14px}
+.hero h1 span{display:inline-block;animation:bob 2.4s ease-in-out infinite}
+.hero h1 span:nth-child(2){animation-delay:.3s}.hero h1 span:nth-child(3){animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
+.hero p{max-width:46ch;margin:0 auto 24px;color:var(--soft);font-size:1.1rem}
+.btn{display:inline-block;border:3px solid var(--line);background:var(--pink);color:var(--on);border-radius:18px;padding:12px 24px;font:800 1.05rem "Baloo 2";text-decoration:none;cursor:pointer;box-shadow:0 5px 0 var(--shadow);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--shadow)}
+.btn.alt{background:var(--card);color:var(--ink);margin-left:8px}
+section{padding:40px 0}
+h2{font-size:clamp(1.7rem,4.5vw,2.4rem);text-align:center;margin-bottom:6px}
+.sub{text-align:center;color:var(--soft);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.card{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:18px;box-shadow:0 6px 0 var(--shadow)}
+.svc{cursor:pointer;text-align:left;font:inherit;color:inherit;transition:transform .15s}
+.svc:hover{transform:rotate(-1.5deg) translateY(-3px)}
+.svc .em{font-size:2rem;display:block;margin-bottom:4px}
+.svc h3{font-size:1.15rem}
+.svc p{margin:4px 0 8px;font-size:.9rem;color:var(--soft)}
+.tag{display:inline-block;background:var(--pink2);border-radius:999px;padding:2px 12px;font-weight:800;font-size:.85rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+label{display:block;font-weight:800;margin:12px 0 4px}
+input,select,textarea{width:100%;border:2.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);padding:10px 12px;font:inherit}
+textarea{min-height:90px;resize:vertical}
+.pay{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--pink2);border-radius:16px;padding:12px 14px;margin-top:12px}
+.pay b{display:block}.pay small{color:var(--soft)}
+.cp{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:6px 12px;font:700 .85rem Nunito;cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
+.steps .card{position:relative;padding-top:30px}
+.steps .card::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:18px;width:34px;height:34px;border-radius:50%;background:var(--pink);color:var(--on);border:3px solid var(--line);display:grid;place-items:center;font:800 1rem "Baloo 2"}
+.steps p{margin:4px 0 0;color:var(--soft)}
+.note{font-size:.85rem;color:var(--soft);text-align:center;margin-top:14px}
+footer{text-align:center;padding:30px 20px 100px;color:var(--soft)}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:6;background:#25d366;color:#fff;border:3px solid #fff;border-radius:999px;padding:12px 18px;font:800 1rem "Baloo 2";text-decoration:none;box-shadow:0 5px 0 rgba(0,0,0,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) scale(.8);background:var(--pink);color:var(--on);padding:8px 18px;border-radius:999px;font-weight:800;opacity:0;pointer-events:none;transition:.2s;z-index:7}
+#toast.on{opacity:1;transform:translateX(-50%) scale(1)}
+.mwrap{position:relative;display:inline-block;margin-bottom:6px}
+.mascot{width:190px;height:auto;display:block;animation:bob 2.6s ease-in-out infinite}
+.bubble{position:absolute;left:74%;top:-6px;background:var(--card);border:3px solid var(--line);border-radius:18px 18px 18px 4px;padding:4px 12px;font:800 .95rem "Baloo 2";white-space:nowrap;box-shadow:0 3px 0 var(--shadow)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.tcard:nth-child(odd){transform:rotate(-1deg)}.tcard:nth-child(even){transform:rotate(1deg)}
+.who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.av{width:46px;height:46px;border-radius:50%;background:var(--pink2);border:3px solid var(--line);display:grid;place-items:center;font-size:1.5rem}
+.who b{display:block;line-height:1.2}.who small{color:var(--soft)}
+.st{color:#ffb400;letter-spacing:2px}
+.tcard p{margin:6px 0 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.petal{display:none}}
+</style>
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+<header><div class="wrap bar">
+<a class="logo" href="#top">🌸 Shabila Joki</a>
+<nav><a href="#layanan">Layanan</a><a href="#testimoni">Testimoni</a><a href="#pesan">Pesan</a><a href="#bayar">Pembayaran</a><a href="#alur">Alur</a></nav>
+<button class="tg" id="tg" type="button" aria-label="Ganti mode gelap atau terang">🌙 Gelap</button>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div class="mwrap">
+<svg class="mascot" viewBox="0 0 220 250" role="img" aria-label="Maskot anime berambut pink">
+<ellipse cx="38" cy="150" rx="24" ry="58" fill="#ff8fba"/><ellipse cx="182" cy="150" rx="24" ry="58" fill="#ff8fba"/>
+<circle cx="110" cy="100" r="80" fill="#ff8fba"/>
+<path d="M68 204 Q110 182 152 204 L164 250 H56Z" fill="#fff" stroke="#ff9fc4" stroke-width="3"/>
+<path d="M90 194 L110 218 L130 194Z" fill="#ff6fa5"/>
+<ellipse cx="110" cy="112" rx="66" ry="58" fill="#ffe6dc"/>
+<ellipse cx="62" cy="142" rx="12" ry="6" fill="#ff9fc4" opacity=".75"/><ellipse cx="158" cy="142" rx="12" ry="6" fill="#ff9fc4" opacity=".75"/>
+<ellipse cx="82" cy="118" rx="14" ry="18" fill="#8a4fff"/><ellipse cx="138" cy="118" rx="14" ry="18" fill="#8a4fff"/>
+<ellipse cx="82" cy="121" rx="8" ry="12" fill="#3b1d6e"/><ellipse cx="138" cy="121" rx="8" ry="12" fill="#3b1d6e"/>
+<circle cx="77" cy="110" r="5" fill="#fff"/><circle cx="87" cy="127" r="2.5" fill="#fff"/><circle cx="133" cy="110" r="5" fill="#fff"/><circle cx="143" cy="127" r="2.5" fill="#fff"/>
+<path d="M66 106 Q82 94 98 106 M122 106 Q138 94 154 106" stroke="#4a2740" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M102 148 Q110 158 118 148" stroke="#c2417c" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M44 100 Q48 36 110 32 Q172 36 176 100 Q152 64 130 82 Q112 56 94 82 Q70 64 44 100Z" fill="#ff8fba"/>
+<circle cx="44" cy="104" r="8" fill="#ff6fa5"/><circle cx="176" cy="104" r="8" fill="#ff6fa5"/>
+<g fill="#fff" stroke="#ff6fa5" stroke-width="3"><ellipse cx="146" cy="44" rx="16" ry="10" transform="rotate(-25 146 44)"/><ellipse cx="174" cy="44" rx="16" ry="10" transform="rotate(25 174 44)"/><circle cx="160" cy="46" r="7" fill="#ff6fa5"/></g>
+<text x="12" y="40" font-size="24">✨</text><text x="186" y="150" font-size="22">💖</text>
+</svg>
+<div class="bubble">Halo, kak! 🌸</div>
+</div>
+<h1><span>Tugas</span> <span>numpuk?</span> <span>Serahin!</span> 🎀</h1>
+<p>Dari rangkuman sampai edit video, dikerjakan rapi dan tepat waktu. Kamu tinggal santai sambil minum boba.</p>
+<a class="btn" href="#pesan">Pesan sekarang</a><a class="btn alt" href="#layanan">Lihat layanan</a>
+</div>
+
+<section id="layanan"><div class="wrap">
+<h2>Layanan kami 🍓</h2>
+<p class="sub">Klik salah satu layanan untuk langsung memilihnya di form pesan.</p>
+<div class="grid" id="svcs"></div>
+<p class="note">Harga di atas contoh awal, final tergantung tingkat kesulitan dan deadline.</p>
+</div></section>
+
+<section id="testimoni"><div class="wrap">
+<h2>Kata mereka 🥰</h2>
+<p class="sub">Cerita dari kakak-kakak yang tugasnya sudah beres.</p>
+<div class="tgrid" id="tm"></div>
+<p class="note" id="tempty">Belum ada testimoni. Jadilah yang pertama! 🌷</p>
+<div class="card" id="sub" hidden style="max-width:640px;margin:26px auto 0">
+<h3>Tulis testimoni 💬</h3>
+<label for="sn">Nama (boleh inisial)</label><input id="sn" maxlength="40">
+<label for="sj">Keterangan</label><input id="sj" maxlength="50" placeholder="contoh: Mahasiswa Hukum">
+<label for="sr">Bintang</label><select id="sr"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+<label for="st">Testimoni</label><textarea id="st" maxlength="300"></textarea>
+<p style="margin:14px 0 0"><button class="btn" id="ssend" type="button">Kirim testimoni</button></p>
+<p class="note" id="smsg" role="status">Testimonimu tayang setelah disetujui admin.</p>
+</div>
+</div></section>
+
+<section id="pesan"><div class="wrap">
+<h2>Pesan lewat WhatsApp 💌</h2>
+<p class="sub">Isi form singkat ini, lalu pesanmu terkirim ke WhatsApp admin.</p>
+<div class="card" style="max-width:640px;margin:0 auto">
+<label for="n">Nama kamu</label><input id="n" placeholder="contoh: Lelly">
+<label for="s">Pilih layanan</label><select id="s"></select>
+<label for="d">Deadline</label><input id="d" type="date">
+<label for="m">Detail tugas</label><textarea id="m" placeholder="Jumlah halaman, topik, format, dan catatan lain"></textarea>
+<p style="margin:16px 0 0"><button class="btn" id="go" type="button">Kirim ke WhatsApp 💬</button></p>
+</div>
+</div></section>
+
+<section id="bayar"><div class="wrap">
+<h2>Cara pembayaran 💸</h2>
+<p class="sub">Bayar DP dulu, sisanya setelah hasil kamu setujui.</p>
+<div class="two">
+<div class="card"><h3>Transfer &amp; dompet digital</h3>
+<div class="pay"><div><b>Bank BCA</b><small>a.n. Nama Pemilik · 1234567890</small></div><button class="cp" type="button" data-c="1234567890">Salin</button></div>
+<div class="pay"><div><b>DANA / OVO / GoPay</b><small>a.n. Nama Pemilik · 081234567890</small></div><button class="cp" type="button" data-c="081234567890">Salin</button></div>
+<div class="pay"><div><b>QRIS</b><small>Kode QR dikirim admin lewat WhatsApp</small></div></div>
+</div>
+<div class="card"><h3>Aturan pembayaran</h3>
+<div class="pay"><div><b>DP 50%</b><small>Dibayar sebelum pengerjaan dimulai</small></div></div>
+<div class="pay"><div><b>Pelunasan 50%</b><small>Dibayar setelah hasil sesuai kesepakatan</small></div></div>
+<div class="pay"><div><b>Kirim bukti bayar</b><small>Screenshot dikirim ke WhatsApp admin</small></div></div>
+</div>
+</div>
+<p class="note">Nomor rekening di atas hanya contoh. Ganti dengan data asli kamu.</p>
+</div></section>
+
+<section id="alur"><div class="wrap">
+<h2>Alurnya gampang 🧸</h2>
+<p class="sub">Empat langkah dari konsultasi sampai tugas beres.</p>
+<div class="steps">
+<div class="card"><h3>Konsultasi</h3><p>Ceritakan tugasmu lewat WhatsApp, gratis.</p></div>
+<div class="card"><h3>Bayar DP</h3><p>Setuju harga, transfer DP 50%.</p></div>
+<div class="card"><h3>Dikerjakan</h3><p>Admin kabari progres sampai selesai.</p></div>
+<div class="card"><h3>Revisi &amp; lunas</h3><p>Cek hasil, minta revisi, lalu lunasi.</p></div>
+</div>
+</div></section>
+</main>
+
+<section id="adm" hidden><div class="wrap">
+<h2>Admin testimoni 🔑</h2>
+<p class="sub">Panel ini hanya terlihat olehmu. Setujui kiriman pengunjung atau tambahkan sendiri.</p>
+<div class="card" style="max-width:640px;margin:0 auto">
+<h3>Menunggu persetujuan</h3><div id="plist"></div>
+<h3 style="margin-top:18px">Tambah sendiri</h3>
+<label for="an">Nama (boleh inisial)</label><input id="an" maxlength="40">
+<label for="aj">Keterangan</label><input id="aj" maxlength="50" placeholder="contoh: Mahasiswa Hukum">
+<label for="ae">Avatar emoji</label><input id="ae" maxlength="4" value="🌸">
+<label for="ar">Bintang</label><select id="ar"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+<label for="at">Isi testimoni</label><textarea id="at" maxlength="300"></textarea>
+<p style="margin:14px 0 0"><button class="btn" id="aadd" type="button">Tambah &amp; tayangkan</button></p>
+<h3 style="margin-top:18px">Sudah tayang</h3><div id="alist"></div>
+<p class="note" id="amsg" role="status"></p>
+</div>
+</div></section>
+
+<footer>Dibuat dengan 🌷 untuk mahasiswa yang lagi sibuk.<br>Pinky Joki © 2026</footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">💬 Konsultasi WhatsApp</a>
+<div id="toast" role="status"></div>
+
+<script>
+var WA="6281234567890"; /* ganti dengan nomor WhatsApp kamu, format 62 tanpa 0 */
+var S=[["📝","Merangkum","Materi panjang jadi ringkas dan mudah dipahami","Rp 2rb/hal"],
+["⌨️","Jasa Ketik","Ketik ulang dari tulisan tangan, foto, atau PDF","Rp 2rb/hal"],
+["📚","Makalah","Disusun lengkap dengan sitasi dan daftar pustaka","Rp 2rb/hal"],
+["📋","Laporan","Laporan praktikum, magang, atau kegiatan","Rp 2rb/hal"],
+["📊","Power Point","Slide rapi dengan desain manis","Rp 3rb/slide"],
+["🔍","Review Jurnal","Ringkasan dan telaah jurnal ilmiah","Rp 15rb"],
+["📰","Review Artikel","Telaah artikel singkat dan jelas","Rp 15rb"],
+["🎨","Desain Poster","Poster kreatif siap cetak atau posting","Rp 15rb"],
+["🧮","Excel","Tabel, rumus, grafik, dan olah data","Rp 10rb"],
+["📝","Tulis Tangan","Menulis, dan tulisan rapi","Rp 5rb/hal"]];
+var g=document.getElementById("svcs"),sel=document.getElementById("s");
+S.forEach(function(x,i){
+var b=document.createElement("button");b.type="button";b.className="card svc";
+b.innerHTML='<span class="em">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p><span class="tag">mulai '+x[3]+'</span>';
+b.onclick=function(){sel.value=x[1];document.getElementById("pesan").scrollIntoView({behavior:"smooth"});toast("Dipilih: "+x[1])};
+g.appendChild(b);
+var o=document.createElement("option");o.textContent=x[1];sel.appendChild(o)});
+function toast(t){var e=document.getElementById("toast");e.textContent=t;e.className="on";setTimeout(function(){e.className=""},1800)}
+document.getElementById("wa").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Halo kak, aku mau konsultasi dulu ya 🌸");
+document.getElementById("go").onclick=function(){
+var n=document.getElementById("n").value.trim()||"-",d=document.getElementById("d").value||"-",m=document.getElementById("m").value.trim()||"-";
+var t="Halo kak, aku mau pesan jasa 🌸\nNama: "+n+"\nLayanan: "+sel.value+"\nDeadline: "+d+"\nDetail: "+m;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener")};
+document.querySelectorAll(".cp").forEach(function(b){b.onclick=function(){
+var v=b.getAttribute("data-c");
+try{navigator.clipboard.writeText(v).then(function(){toast("Tersalin ✨")},function(){toast(v)})}catch(e){toast(v)}}});
+/* testimoni tersimpan di database halaman */
+var T=[],tm=document.getElementById("tm"),adm={refresh:function(){}};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function g(k){return document.getElementById(k).value.trim()}
+function clean(d){return{emoji:String(d.emoji||"🌸").slice(0,4),name:String(d.name||"").slice(0,40),desc:String(d.desc||"").slice(0,50),stars:Math.max(1,Math.min(5,+d.stars||5)),text:String(d.text||"").slice(0,300)}}
+function renderT(){tm.textContent="";document.getElementById("tempty").hidden=T.length>0;
+T.forEach(function(x){var c=el("div","card tcard"),w=el("div","who"),d=document.createElement("div");
+d.appendChild(el("b","",x.name));d.appendChild(el("small","",x.desc));w.appendChild(el("span","av",x.emoji));w.appendChild(d);
+var s=el("div","st","★".repeat(x.stars)+"☆".repeat(5-x.stars));s.setAttribute("aria-label","Bintang "+x.stars+" dari 5");
+c.appendChild(w);c.appendChild(s);c.appendChild(el("p","",x.text));tm.appendChild(c)})}
+renderT();
+(async function(){try{
+if(!window.claude)return;
+var db=await claude.use("db");if(!db)return;
+var pub=db.collection("testimoni"),pen=db.collection("pending"),AV=["🐰","🐻","🐱","🦊","🐼","🐹"];
+pub.orderBy("at","desc").limit(60).onSnapshot(function(s){T=s.docs.map(function(d){var x=clean(d.data()||{});x.id=d.id;return x});renderT();adm.refresh()},function(){});
+document.getElementById("sub").hidden=false;
+var SM=document.getElementById("smsg"),SB=document.getElementById("ssend");
+SB.onclick=async function(){var n=g("sn"),t=g("st");if(!n||!t){SM.textContent="Isi nama dan testimoninya dulu ya.";return}
+SB.disabled=true;
+try{await pen.add({emoji:AV[Math.floor(Math.random()*AV.length)],name:n,desc:g("sj")||"Pelanggan",stars:+g("sr"),text:t,at:Date.now()});
+["sn","sj","st"].forEach(function(k){document.getElementById(k).value=""});SM.textContent="Terima kasih! 🌸 Testimonimu tayang setelah disetujui admin."}
+catch(e){SM.textContent=(e&&e.code==="not_granted")?"Akunmu belum punya izin untuk mengirim testimoni.":"Gagal mengirim. Coba lagi sebentar lagi.";SB.disabled=false;return}
+setTimeout(function(){SB.disabled=false},4000)};
+/* panel admin: hanya untuk pemilik */
+var u=await claude.use("user"),owner=false;try{owner=!!(u&&await u.isOwner())}catch(e){}
+if(!owner)return;
+var box=document.getElementById("adm"),L=document.getElementById("alist"),P=document.getElementById("plist"),M=document.getElementById("amsg");
+box.hidden=false;
+function fail(){M.textContent="Gagal menyimpan perubahan. Coba lagi."}
+function btn(t,f){var b=el("button","cp",t);b.type="button";b.onclick=f;return b}
+function row(x,bs){var r=el("div","pay"),d=document.createElement("div");
+d.appendChild(el("b","",x.emoji+" "+x.name+" · "+x.stars+"★"));d.appendChild(el("small","",x.text.slice(0,70)));
+r.appendChild(d);var q=el("div");q.style.cssText="display:flex;gap:6px";bs.forEach(function(b){q.appendChild(b)});r.appendChild(q);return r}
+adm.refresh=function(){L.textContent="";T.forEach(function(x){L.appendChild(row(x,[btn("Hapus",function(){pub.doc(x.id).delete().catch(fail)})]))})};
+adm.refresh();
+pen.orderBy("at","desc").limit(50).onSnapshot(function(s){P.textContent="";
+if(s.empty)P.appendChild(el("p","note","Belum ada kiriman baru."));
+s.docs.forEach(function(d){var x=clean(d.data()||{});
+P.appendChild(row(x,[btn("Setujui",function(){pub.add({emoji:x.emoji,name:x.name,desc:x.desc,stars:x.stars,text:x.text,at:Date.now()}).then(function(){return db.doc("pending/"+d.id).delete()}).catch(fail)}),
+btn("Tolak",function(){db.doc("pending/"+d.id).delete().catch(fail)})]))})},function(){});
+document.getElementById("aadd").onclick=function(){var n=g("an"),t=g("at");if(!n||!t){M.textContent="Isi nama dan testimoninya dulu ya.";return}
+pub.add({emoji:g("ae")||"🌸",name:n,desc:g("aj")||"Pelanggan",stars:+g("ar"),text:t,at:Date.now()}).then(function(){["an","aj","at"].forEach(function(k){document.getElementById(k).value=""});M.textContent="Tayang ✨"}).catch(fail)};
+}catch(e){}})();
+/* tema */
+var root=document.documentElement,tg=document.getElementById("tg");
+function dark(){return root.getAttribute("data-theme")==="dark"}
+function paint(){tg.textContent=dark()?"☀️ Terang":"🌙 Gelap"}
+var saved=null;try{saved=localStorage.getItem("pj-theme")}catch(e){}
+if(!saved)saved=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";
+root.setAttribute("data-theme",saved);paint();
+tg.onclick=function(){var v=dark()?"light":"dark";root.setAttribute("data-theme",v);try{localStorage.setItem("pj-theme",v)}catch(e){}paint()};
+/* bunga jatuh */
+var P=document.getElementById("petals"),E=["🌸","🌸","🌸","💮","🌷"];
+for(var i=0;i<18;i++){var p=document.createElement("span");p.className="petal";p.textContent=E[i%E.length];
+p.style.left=(Math.random()*100)+"%";p.style.fontSize=(14+Math.random()*16)+"px";
+p.style.animationDuration=(9+Math.random()*9)+"s";p.style.animationDelay=(-Math.random()*14)+"s";P.appendChild(p)}
+</script>
+</body>
+</html>
